@@ -1,0 +1,30 @@
+{
+  "requiredEntities": [
+    "Vehicle",
+    "ParkingSpot",
+    "ParkingFloor",
+    "Ticket",
+    "PricingStrategy"
+  ],
+  "optionalEntities": [
+    "Payment",
+    "Gate",
+    "DisplayBoard"
+  ],
+  "requiredRelationships": [
+    {
+      "from": "ParkingFloor",
+      "to": "ParkingSpot",
+      "type": "composition"
+    },
+    {
+      "from": "Ticket",
+      "to": "Vehicle",
+      "type": "association"
+    }
+  ],
+  "commonMistakes": [
+    "Treating VehicleType as an entity instead of an enum",
+    "Missing a strategy abstraction for pricing"
+  ]
+}

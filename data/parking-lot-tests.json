@@ -1,0 +1,40 @@
+{
+  "visibleTestCases": [
+    {
+      "description": "Park a vehicle in an empty lot",
+      "input": "CAR C1",
+      "expectedOutput": "PARKED"
+    },
+    {
+      "description": "Calculate a parking fee",
+      "input": "CAR C1 120",
+      "expectedOutput": "FEE"
+    }
+  ],
+  "hiddenTestCases": [
+    {
+      "description": "Lot is completely full",
+      "input": "FULL",
+      "expectedOutput": "FULL"
+    },
+    {
+      "description": "Vehicle type has no compatible spot",
+      "input": "INCOMPATIBLE",
+      "expectedOutput": "NO_SPOT"
+    }
+  ],
+  "edgeCases": [
+    {
+      "description": "Concurrent parking attempts on the last spot",
+      "category": "concurrency"
+    },
+    {
+      "description": "Negative/zero duration for fee calculation",
+      "category": "invalid-input"
+    },
+    {
+      "description": "Ticket lookup for a vehicle that already exited",
+      "category": "state"
+    }
+  ]
+}
